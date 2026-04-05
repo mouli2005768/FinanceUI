@@ -37,7 +37,8 @@ export const BalanceChart = () => {
           </ResponsiveContainer>
         ) : (
           <div style={{ height: '100%', display: 'flex', alignItems:'center', justifyContent:'center', color: 'var(--text-secondary)'}}>
-            No transactions yet
+            Not Yet Transactions
+            
           </div>
         )}
       </div>
