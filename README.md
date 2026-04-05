@@ -18,16 +18,4 @@ Built using React, Vite, standard Vanilla CSS, and Recharts.
 - Lucide React (Icons)
 - React Router DOM
 
-## How to Run
 
-1. **Install dependencies:**
-   ```bash
-   npm install
-   ```
-
-2. **Start the development server:**
-   ```bash
-   npm run dev
-   ```
-
-3. **Open your browser** and navigate to the local server URL provided (typically http://localhost:5173).
